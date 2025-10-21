@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "module": "nodenext",
+    "target": "es2022",
+    "moduleResolution": "nodenext",
+    "esModuleInterop": true,
+    "strict": true,
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "paths": { "@/*": ["./src"] },
+    "skipLibCheck": true,
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+    "baseUrl": "./src"
+  },
+  "files": ["src/global.d.ts"], // ⬅️ tambahkan baris ini
+  "include": ["src/**/*"],
+  "exclude": ["node_modules"]
+}

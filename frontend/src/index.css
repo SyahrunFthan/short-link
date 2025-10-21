@@ -1,0 +1,206 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Economics Study Program Design System
+All colors MUST be HSL for proper theming support.
+*/
+
+@layer base {
+  :root {
+    --background: 210 20% 98%; /* Neutral Light #F9FAFB */
+    --foreground: 215 25% 27%; /* Text Light Mode #1F2937 */
+
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+
+    /* Economics Program Brand Colors */
+    --primary: 221 68% 33%; /* Deep Blue #1E3A8A */
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 221 68% 45%;
+
+    --secondary: 158 64% 25%; /* Emerald Green #047857 */
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 210 20% 98%; /* Soft Gray #F9FAFB */
+    --muted-foreground: 215 25% 27%; /* Slate Gray #1F2937 */
+
+    /* Accent Colors */
+    --accent-green: 158 64% 25%; /* Emerald Green #047857 */
+    --accent-gold: 32 95% 44%; /* Amber Gold #D97706 */
+    --accent: 32 95% 44%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 221 83% 53%;
+
+    /* Custom Design Tokens */
+    --hero-overlay: 222.2 84% 4.9% / 0.6;
+    --card-shadow: 0 4px 6px -1px hsl(0 0% 0% / 0.1);
+    --card-shadow-hover: 0 10px 25px -3px hsl(221 83% 53% / 0.1);
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)));
+    --gradient-hero: linear-gradient(
+      135deg,
+      hsl(var(--primary)) 0%,
+      hsl(var(--accent-purple)) 100%
+    );
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark Theme - Economics Program */
+    --background: 215 28% 9%; /* Rich Black #111827 */
+    --foreground: 220 13% 91%; /* Light Gray #E5E7EB */
+
+    --card: 222.2 84% 9%;
+    --card-foreground: 220 13% 91%;
+
+    --popover: 222.2 84% 9%;
+    --popover-foreground: 220 13% 91%;
+
+    --primary: 221 68% 33%; /* Keep brand blue */
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 221 68% 45%;
+
+    --secondary: 158 64% 25%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent-green: 158 64% 25%;
+    --accent-gold: 32 95% 44%;
+    --accent: 32 95% 44%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 221 83% 53%;
+
+    --hero-overlay: 0 0% 0% / 0.7;
+    --card-shadow: 0 4px 6px -1px hsl(0 0% 0% / 0.3);
+    --card-shadow-hover: 0 10px 25px -3px hsl(221 83% 53% / 0.2);
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+.rte-editor ul {
+  list-style: disc;
+  padding-left: 1.5rem;
+}
+.rte-editor ol {
+  list-style: decimal;
+  padding-left: 1.5rem;
+}
+
+/* Heading kelihatan beda dari paragraf */
+.rte-editor h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0.5em 0;
+}
+.rte-editor h2 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 0.5em 0;
+}
+.rte-editor h3 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin: 0.5em 0;
+}
+
+/* Placeholder saat kosong (opsional) */
+.rte-editor:empty:before {
+  content: attr(data-placeholder);
+  color: #9ca3af; /* gray-400 */
+}
+
+.editor-content ol {
+  list-style: decimal;
+  list-style-position: outside;
+  margin: 1em 0;
+  padding-left: 2em;
+  font-size: 20px;
+}
+
+.editor-content ul {
+  list-style: disc;
+  list-style-position: outside;
+  margin: 1em 0;
+  padding-left: 2em;
+  font-size: 20px;
+}
+
+.editor-content li {
+  display: list-item;
+  margin: 0.25em 0;
+  font-size: 20px;
+}
+
+.scroll-hide::-webkit-scrollbar {
+  display: none;
+}
+.scroll-hide {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1; /* abu-abu */
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #94a3b8; /* hover lebih gelap */
+}

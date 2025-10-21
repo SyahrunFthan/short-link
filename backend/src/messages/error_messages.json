@@ -1,0 +1,25 @@
+{
+	"auth": {
+		"is_email": "auth.is_email",
+		"required_email": "auth.required_email",
+		"required_username": "auth.required_username",
+		"required_role_access": "auth.required_role_access",
+		"required_password": "auth.required_password",
+		"auth_fail": "auth.auth_fail",
+		"already_exist": "auth.already_exist"
+	},
+	"user": {
+		"password": {
+			"min": "user.password.min",
+			"upper_case": "user.password.upper_case",
+			"lower_case": "user.password.lower_case",
+			"number": "user.password.number",
+			"symbol": "user.password.symbol"
+		}
+	},
+	"message": {
+		"create_fail": "message.create_fail",
+		"create_success": "message.create_success",
+		"auth_fail": "message.auth_fail"
+	}
+}
